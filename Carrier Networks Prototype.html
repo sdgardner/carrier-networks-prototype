@@ -292,11 +292,11 @@
   <!-- ============ SCREEN · CUSTOMER BENCH ============ -->
   <div data-screen="bench" style="flex:1;min-width:0;display:none;flex-direction:column;height:100%;background:var(--gray-50);">
     <div style="padding:18px 28px 20px;background:#fff;border-bottom:1px solid var(--gray-200);flex-shrink:0;">
-      <div style="display:flex;align-items:center;gap:7px;font:400 12px/1 var(--font-sans);color:var(--gray-500);margin-bottom:13px;"><a href="#" data-go="customers" style="color:var(--blue-700);text-decoration:none;">Customers</a><i data-lucide="chevron-right" width="13" height="13"></i><span style="color:var(--gray-700);font-weight:700;">Wayfair</span></div>
+      <div style="display:flex;align-items:center;gap:7px;font:400 12px/1 var(--font-sans);color:var(--gray-500);margin-bottom:13px;"><a href="#" data-go="customers" style="color:var(--blue-700);text-decoration:none;">Customers</a><i data-lucide="chevron-right" width="13" height="13"></i><span id="benchCrumb" style="color:var(--gray-700);font-weight:700;">Wayfair</span></div>
       <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:24px;">
         <div style="display:flex;align-items:center;gap:15px;">
-          <div style="width:50px;height:50px;border-radius:10px;background:var(--blue-100);color:var(--blue-800);font:700 19px/1 var(--font-sans);display:grid;place-items:center;">Wf</div>
-          <div><div style="font:700 25px/1.05 var(--font-sans);color:var(--gray-900);">Wayfair</div><div style="display:flex;align-items:center;gap:9px;margin-top:9px;font:400 13px/1 var(--font-sans);color:var(--gray-600);"><span><b style="color:var(--gray-800);">12</b> active lanes</span><span style="color:var(--gray-300);">·</span><span><b style="color:var(--gray-800);">5</b> carriers on bench</span><span style="color:var(--gray-300);">·</span><span><b style="color:var(--green-800);">92%</b> network on-time</span><span style="color:var(--gray-300);">·</span><span><b style="color:var(--gray-800);">3</b> autobooking enabled</span></div></div>
+          <div id="benchAv" style="width:50px;height:50px;border-radius:10px;background:var(--blue-100);color:var(--blue-800);font:700 19px/1 var(--font-sans);display:grid;place-items:center;">Wf</div>
+          <div><div id="benchName" style="font:700 25px/1.05 var(--font-sans);color:var(--gray-900);">Wayfair</div><div id="benchStats" style="display:flex;align-items:center;gap:9px;margin-top:9px;font:400 13px/1 var(--font-sans);color:var(--gray-600);"><span><b style="color:var(--gray-800);">12</b> active lanes</span><span style="color:var(--gray-300);">·</span><span><b style="color:var(--gray-800);">5</b> carriers on bench</span><span style="color:var(--gray-300);">·</span><span><b style="color:var(--green-800);">92%</b> network on-time</span><span style="color:var(--gray-300);">·</span><span><b style="color:var(--gray-800);">3</b> autobooking enabled</span></div></div>
         </div>
         <button data-toast="Network settings saved" class="cn-out" style="height:40px;padding:0 16px;border:1px solid var(--gray-300);background:#fff;border-radius:6px;font:700 14px/1 var(--font-sans);color:var(--gray-800);cursor:pointer;display:inline-flex;align-items:center;gap:8px;flex-shrink:0;"><i data-lucide="sliders-horizontal" width="17" height="17"></i>Network settings</button>
       </div>
@@ -350,7 +350,7 @@
           </tbody>
         </table>
       </div>
-      <div style="display:flex;align-items:center;gap:9px;margin-bottom:12px;"><div style="width:26px;height:26px;border-radius:6px;background:var(--accent);display:grid;place-items:center;color:#fff;"><i data-lucide="sparkles" width="15" height="15"></i></div><div style="font:700 17px/1 var(--font-sans);color:var(--gray-900);">Recommended by uShip</div><div style="font:400 12.5px/1 var(--font-sans);color:var(--gray-600);">Top performers on Wayfair's lanes that aren't on the bench yet</div></div>
+      <div style="display:flex;align-items:center;gap:9px;margin-bottom:12px;"><div style="width:26px;height:26px;border-radius:6px;background:var(--accent);display:grid;place-items:center;color:#fff;"><i data-lucide="sparkles" width="15" height="15"></i></div><div style="font:700 17px/1 var(--font-sans);color:var(--gray-900);">Recommended by uShip</div><div id="benchRecSub" style="font:400 12.5px/1 var(--font-sans);color:var(--gray-600);">Top performers on Wayfair's lanes that aren't on the bench yet</div></div>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
         <div style="background:var(--accent-soft);border:1px solid var(--accent);border-radius:8px;padding:18px;">
           <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px;"><div><div style="font:700 16px/1 var(--font-sans);color:var(--gray-900);">Saguaro Logistics</div><div style="display:flex;align-items:center;gap:8px;margin-top:8px;flex-wrap:wrap;"><span style="display:inline-flex;align-items:center;gap:4px;font:700 12px/1 var(--font-sans);color:var(--gray-700);"><i data-lucide="star" width="13" height="13" style="color:var(--accent);fill:var(--accent)"></i>4.8</span><span style="height:19px;padding:0 7px;border-radius:2px;background:var(--green-50);border:1px solid var(--green-700);font:700 9.5px/17px var(--font-sans);letter-spacing:.04em;text-transform:uppercase;color:var(--green-800);">Top-rated</span></div></div><div style="text-align:right;flex-shrink:0;"><div style="display:flex;align-items:baseline;gap:4px;justify-content:flex-end;"><span style="font:700 26px/1 var(--font-sans);font-variant-numeric:tabular-nums;color:var(--gray-900);">93</span><span style="font:600 11px/1 var(--font-sans);color:var(--gray-500);">/100</span></div><div style="font:700 11px/1 var(--font-sans);color:var(--gray-500);margin-top:5px;">uShip score</div></div></div>
@@ -805,6 +805,23 @@ class Component extends DCLogic {
     const end = () => { if (act) { act = false; mz.style.cursor = 'grab'; setTimeout(() => { this._dragged = false; }, 0); } };
     window.addEventListener('pointermove', move); window.addEventListener('pointerup', end); window.addEventListener('pointercancel', end);
   }
+  applyBenchCust(name) {
+    const m = {
+      'Wayfair': { av: 'Wf', lanes: 12, bench: 5, ot: 92, auto: 3 },
+      'Carvana': { av: 'Cv', lanes: 9, bench: 6, ot: 90, auto: 4 },
+      'West Elm': { av: 'We', lanes: 7, bench: 9, ot: 96, auto: 6 },
+      'PODS': { av: 'Po', lanes: 5, bench: 4, ot: 86, auto: 2 },
+      'Article': { av: 'Ar', lanes: 6, bench: 7, ot: 94, auto: 5 },
+      'Miller & Sons': { av: 'Ms', lanes: 2, bench: 1, ot: 99, auto: 1 }
+    }[name];
+    if (!m) return;
+    const txt = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+    txt('benchCrumb', name); txt('benchName', name); txt('benchAv', m.av);
+    const otc = m.ot < 90 ? 'var(--red-700)' : 'var(--green-800)';
+    const st = document.getElementById('benchStats');
+    if (st) st.innerHTML = '<span><b style="color:var(--gray-800);">' + m.lanes + '</b> active lanes</span><span style="color:var(--gray-300);">\u00b7</span><span><b style="color:var(--gray-800);">' + m.bench + '</b> carrier' + (m.bench === 1 ? '' : 's') + ' on bench</span><span style="color:var(--gray-300);">\u00b7</span><span><b style="color:' + otc + ';">' + m.ot + '%</b> network on-time</span><span style="color:var(--gray-300);">\u00b7</span><span><b style="color:var(--gray-800);">' + m.auto + '</b> autobooking enabled</span>';
+    txt('benchRecSub', "Top performers on " + name + "'s lanes that aren't on the bench yet");
+  }
   show(name) {
     const root = document.getElementById('dc-root');
     if (!root) return;
@@ -857,7 +874,7 @@ class Component extends DCLogic {
     const oa = e.target.closest('[data-open-add]'); if (oa) { e.preventDefault(); this.openAdd(); return; }
     const ca = e.target.closest('[data-close-add]'); if (ca) { this.closeAdd(); return; }
     const bm0 = e.target.closest('[data-bench]'); if (bm0) { e.preventDefault(); this.openBenchModal(bm0.getAttribute('data-bench')); return; }
-    const go = e.target.closest('[data-go]'); if (go) { e.preventDefault(); this.show(go.getAttribute('data-go')); return; }
+    const go = e.target.closest('[data-go]'); if (go) { e.preventDefault(); const g = go.getAttribute('data-go'); if (g === 'bench') { const nm = go.querySelector('td span'); if (nm) this.applyBenchCust(nm.textContent.trim()); } this.show(g); return; }
     const nav = e.target.closest('[data-nav]'); if (nav && nav.hasAttribute('data-nav') && nav.tagName === 'A') { e.preventDefault(); this.show(nav.getAttribute('data-nav')); return; }
     const loc = e.target.closest('[data-loc]'); if (loc) { if (this._dragged) return; this.cityClick(loc.getAttribute('data-loc')); return; }
     const cl = e.target.closest('[data-close-loc]'); if (cl) { this.clearSel(); this.hideLoc(); return; }
